@@ -287,3 +287,9 @@ if st.session_state.filtered_cohort is not None:
             st.pyplot(fig)
             plt.close(fig)
 
+st.divider()
+st.caption("⚠️ **DISCLAIMER:** This tool is for educational and clinical decision support purposes only.")
+st.caption("It is NOT a substitute for professional medical advice, diagnosis, or treatment.")
+st.caption("All outputs, calculations, and triage recommendations must be independently verified by a qualified healthcare provider.")
+st.caption("Do not prescribe or make clinical decisions based solely on this software.")
+
