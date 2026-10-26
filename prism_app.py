@@ -2,9 +2,9 @@ import streamlit as st
 import matplotlib.pyplot as plt
 import pandas as pd
 from prism_engine import generate_synthetic_data, fetch_clinical_trials, run_cohort_analysis
-from prism_mysql import save_pipeline_run
 
-st.title("PRISM: Advanced Clinical Pipeline")
+
+
 
 if "filtered_cohort" not in st.session_state:
     st.session_state.filtered_cohort = None
